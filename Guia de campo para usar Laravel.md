@@ -12,3 +12,7 @@ Vou seguir a documentação do Laravel disponível em https://laravel.com/docs/1
 [[2.1 O Básico para Laravel]]
 [[2.2 Ajustando as configs]]
 
+#### 3 Definindo oque eu vou fazer 
+
+[[3 Definindo oque eu vou fazer]]
+
